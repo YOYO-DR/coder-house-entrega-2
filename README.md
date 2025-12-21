@@ -32,4 +32,5 @@ npm run dev
 ```
 
 La aplicación estará disponible en `http://localhost:5173`
-# coder-house-entrega-2
+
+La aplicación se puede ver desplegada en `https://ecommerce-ch.yoyodr.dev`
