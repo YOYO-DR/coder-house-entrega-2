@@ -1,6 +1,6 @@
 import { Disclosure, DisclosureButton } from '@headlessui/react'
 import { Bars3Icon, BellIcon, XMarkIcon } from '@heroicons/react/24/outline'
-import CartWidget from '../CartWidget'
+import CartWidget from '../../../../../components/CartWidget'
 import { useState, useEffect, useRef } from 'react'
 import { Link } from 'react-router'
 import NavbarItemCategoriy from './NavbarItemCategory'

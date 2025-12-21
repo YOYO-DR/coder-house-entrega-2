@@ -1,7 +1,4 @@
-import { useState } from 'react';
 import ItemList from './ItemList'
-import { data, useParams } from 'react-router';
-import { useEffect } from 'react';
 
 const ItemListContainerLoading = () => {
 

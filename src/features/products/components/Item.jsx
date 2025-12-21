@@ -1,4 +1,3 @@
-import { EllipsisHorizontalIcon } from '@heroicons/react/24/solid';
 import { Link } from 'react-router';
 
 const Item = ({ product }) => {
@@ -20,9 +19,6 @@ const Item = ({ product }) => {
         <div>
           <div className="flex justify-between items-start">
             <h3 className="font-bold text-lg text-gray-900">{product.title}</h3>
-            <button className="text-gray-400 hover:text-gray-600">
-              <EllipsisHorizontalIcon className="size-6" />
-            </button>
           </div>
           <p className="text-gray-500 text-sm mt-1 pr-4">
             {product.description}

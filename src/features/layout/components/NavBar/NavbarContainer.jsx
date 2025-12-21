@@ -1,6 +1,6 @@
 import { useEffect } from "react"
 import { useState } from "react"
-import NavBar from "./NavBar"
+import NavBar from "./components/NavBar"
 
 const NavbarContainer = () => {
   const [categories, setCategories] = useState()

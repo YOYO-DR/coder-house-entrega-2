@@ -1,8 +1,8 @@
 import { useState } from 'react';
-import ItemList from './ItemList'
-import { data, useParams } from 'react-router';
+import ItemList from './components/ItemList'
+import { useParams } from 'react-router';
 import { useEffect } from 'react';
-import ItemListContainerLoading from './ItemListContainerLoading';
+import ItemListContainerLoading from './components/ItemListContainerLoading';
 
 const ItemListContainer = () => {
   const { slug } = useParams();
@@ -33,6 +33,7 @@ const ItemListContainer = () => {
       setLoading(false);
     }
     executeFecth();
+
   }, [slug])
 
   if (loading) {
@@ -43,7 +44,7 @@ const ItemListContainer = () => {
     <div className="max-w-6xl mx-auto p-6">
       <div className="mb-6">
         <h2 className="text-2xl font-bold text-gray-900">Productos</h2>
-        <p className="text-gray-500">{slug && `Productos de la categoria ${category?.name}`}</p>
+        <p className="text-gray-500">{category?.name && `Productos de la categoria ${category?.name}`}</p>
       </div>
 
       <ItemList products={products} isLoading={loading} />
